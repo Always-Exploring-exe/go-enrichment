@@ -1,0 +1,159 @@
+########################################
+# Program: dreg
+# Rundate: Thu 14 May 2026 14:09:32
+# Commandline: dreg
+#    -sequence promoters.fa
+#    -pattern GCGC..GCGC
+#    -outfile dreg_results.txt
+#    -rformat3 table
+# Report_format: table
+# Report_file: dreg_results.txt
+########################################
+
+#=======================================
+#
+# Sequence: EMBOSS_038     from: 1   to: 501
+# HitCount: 1
+#
+# Pattern: GCGC..GCGC
+#
+#=======================================
+
+  Start     End  Strand   Score Pattern         
+     26      35       +   0.000 regex:GCGC..GCGC
+
+#---------------------------------------
+#---------------------------------------
+#=======================================
+#
+# Sequence: EMBOSS_044     from: 1   to: 501
+# HitCount: 1
+#
+# Pattern: GCGC..GCGC
+#
+#=======================================
+
+  Start     End  Strand   Score Pattern         
+     74      83       +   0.000 regex:GCGC..GCGC
+
+#---------------------------------------
+#---------------------------------------
+#=======================================
+#
+# Sequence: EMBOSS_089     from: 1   to: 501
+# HitCount: 1
+#
+# Pattern: GCGC..GCGC
+#
+#=======================================
+
+  Start     End  Strand   Score Pattern         
+    370     379       +   0.000 regex:GCGC..GCGC
+
+#---------------------------------------
+#---------------------------------------
+#=======================================
+#
+# Sequence: EMBOSS_090     from: 1   to: 501
+# HitCount: 1
+#
+# Pattern: GCGC..GCGC
+#
+#=======================================
+
+  Start     End  Strand   Score Pattern         
+    351     360       +   0.000 regex:GCGC..GCGC
+
+#---------------------------------------
+#---------------------------------------
+#=======================================
+#
+# Sequence: EMBOSS_091     from: 1   to: 501
+# HitCount: 1
+#
+# Pattern: GCGC..GCGC
+#
+#=======================================
+
+  Start     End  Strand   Score Pattern         
+    349     358       +   0.000 regex:GCGC..GCGC
+
+#---------------------------------------
+#---------------------------------------
+#=======================================
+#
+# Sequence: EMBOSS_121     from: 1   to: 501
+# HitCount: 1
+#
+# Pattern: GCGC..GCGC
+#
+#=======================================
+
+  Start     End  Strand   Score Pattern         
+    377     386       +   0.000 regex:GCGC..GCGC
+
+#---------------------------------------
+#---------------------------------------
+#=======================================
+#
+# Sequence: EMBOSS_130     from: 1   to: 501
+# HitCount: 2
+#
+# Pattern: GCGC..GCGC
+#
+#=======================================
+
+  Start     End  Strand   Score Pattern         
+    392     401       +   0.000 regex:GCGC..GCGC
+    394     403       +   0.000 regex:GCGC..GCGC
+
+#---------------------------------------
+#---------------------------------------
+#=======================================
+#
+# Sequence: EMBOSS_131     from: 1   to: 501
+# HitCount: 2
+#
+# Pattern: GCGC..GCGC
+#
+#=======================================
+
+  Start     End  Strand   Score Pattern         
+    392     401       +   0.000 regex:GCGC..GCGC
+    394     403       +   0.000 regex:GCGC..GCGC
+
+#---------------------------------------
+#---------------------------------------
+#=======================================
+#
+# Sequence: EMBOSS_132     from: 1   to: 501
+# HitCount: 2
+#
+# Pattern: GCGC..GCGC
+#
+#=======================================
+
+  Start     End  Strand   Score Pattern         
+    242     251       +   0.000 regex:GCGC..GCGC
+    261     270       +   0.000 regex:GCGC..GCGC
+
+#---------------------------------------
+#---------------------------------------
+#=======================================
+#
+# Sequence: EMBOSS_133     from: 1   to: 501
+# HitCount: 2
+#
+# Pattern: GCGC..GCGC
+#
+#=======================================
+
+  Start     End  Strand   Score Pattern         
+    226     235       +   0.000 regex:GCGC..GCGC
+    245     254       +   0.000 regex:GCGC..GCGC
+
+#---------------------------------------
+#---------------------------------------
+#=======================================
+#
+# Sequence: EMBOSS_247     from:
